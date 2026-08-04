@@ -11,11 +11,9 @@
 
 - 🎓 Informatics Engineering student focused on backend development
 - ⚙️ I build REST APIs, work with relational databases, and follow clean, maintainable coding practices
-- 🔭 Currently working on: `<tu proyecto actual, ej: an e-commerce API with Spring Boot>`
 - 🌱 Currently learning: **Docker** and **React**
 - 💬 Ask me about: Java, Spring Boot, Spring Data JPA, REST APIs
 - 📫 Reach me at: **jhoel.gavidia01@gmail.com**
-- ⚡ Fun fact: `<un dato personal, ej: I love turning messy requirements into clean APIs>`
 
 ---
 
