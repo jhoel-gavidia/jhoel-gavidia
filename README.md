@@ -78,7 +78,7 @@
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=jhoel-gavidia&show_icons=true&hide_border=true&theme=transparent" alt="Jhoel's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhoel-gavidia&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" height="165"/>
+  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=jhoel-gavidia&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" height="165"/>
 </p>
 
 <p align="left">
