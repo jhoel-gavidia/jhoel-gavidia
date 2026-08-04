@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jhoel Gavidia</h1>
-<h3 align="center">Java Backend Developer | Computer Engineering Student</h3>
+<h3 align="center">Java Backend Developer | Informatics Engineering Student</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&lines=Building+REST+APIs+with+Java+%26+Spring+Boot;Clean+code+%26+good+practices;Always+learning+something+new" alt="Typing SVG" />
@@ -9,11 +9,13 @@
 
 ### 🚀 About Me
 
-- 🎓 Computer Engineering student focused on backend development
+- 🎓 Informatics Engineering student focused on backend development
 - ⚙️ I build REST APIs, work with relational databases, and follow clean, maintainable coding practices
+- 🔭 Currently working on: `<tu proyecto actual, ej: an e-commerce API with Spring Boot>`
 - 🌱 Currently learning: **Docker** and **React**
 - 💬 Ask me about: Java, Spring Boot, Spring Data JPA, REST APIs
 - 📫 Reach me at: **jhoel.gavidia01@gmail.com**
+- ⚡ Fun fact: `<un dato personal, ej: I love turning messy requirements into clean APIs>`
 
 ---
 
@@ -44,40 +46,10 @@
 
 ---
 
-### 📌 Featured Projects
-
-> Reemplaza esto con 2-3 de tus mejores repos. Este formato ayuda a que reclutadores vean tu trabajo sin tener que explorar todo tu perfil.
-
-<table>
-  <tr>
-    <td width="50%">
-      <h4>🔹 &lt;Nombre del proyecto&gt;</h4>
-      <p>&lt;Descripción breve: qué problema resuelve y qué destaca&gt;</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
-      </p>
-      <a href="#">🔗 Ver repositorio</a>
-    </td>
-    <td width="50%">
-      <h4>🔹 &lt;Nombre del proyecto&gt;</h4>
-      <p>&lt;Descripción breve: qué problema resuelve y qué destaca&gt;</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-      </p>
-      <a href="#">🔗 Ver repositorio</a>
-    </td>
-  </tr>
-</table>
-
----
-
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=jhoel-gavidia&show_icons=true&hide_border=true&theme=transparent" alt="Jhoel's GitHub stats" height="165"/>
+  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=jhoel-gavidia&show_icons=true&hide_border=true&theme=transparent" alt="Jhoel's GitHub stats" height="165"/>
   <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=jhoel-gavidia&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" height="165"/>
 </p>
 
