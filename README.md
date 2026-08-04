@@ -38,11 +38,11 @@ I build REST APIs, work with relational databases, and focus on writing clean an
 ## GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=jhoel-gavidia&show_icons=true&hide_border=true" alt="Jhoel's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=jhoel-gavidia&layout=compact&hide_border=true" alt="Top Languages" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=jhoel-gavidia&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" alt="Jhoel's GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhoel-gavidia&layout=compact&hide_border=true&langs_count=8" alt="Top Languages" height="165"/>
 </p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=jhoel-gavidia&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=jhoel-gavidia&hide_border=true" alt="GitHub Streak"/>
 
 ---
 
