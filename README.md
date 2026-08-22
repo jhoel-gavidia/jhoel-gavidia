@@ -10,10 +10,22 @@
 ### 🚀 About Me
 
 - 🎓 Informatics Engineering student focused on backend development
-- ⚙️ I build REST APIs, work with relational databases, and follow clean, maintainable coding practices
-- 🌱 Currently learning: **Docker** and **React**
-- 💬 Ask me about: Java, Spring Boot, Spring Data JPA, REST APIs
+- ⚙️ I build REST APIs with Java & Spring Boot, secured with Spring Security and JWT, backed by relational databases and automated tests
+- 🌱 Currently learning: **microservices** and **cloud deployment (AWS)**
+- 💬 Ask me about: Java, Spring Boot, Spring Data JPA, REST APIs, JWT
 - 📫 Reach me at: **jhoel.gavidia01@gmail.com**
+
+---
+
+### 📌 Featured Projects
+
+**[empleados-api](https://github.com/jhoel-gavidia/empleados-api)** — REST API for employee & department management
+Java 21 · Spring Boot · Spring Security (JWT) · PostgreSQL · Docker · GitHub Actions CI/CD · Testcontainers
+🔗 [Live API](https://empleados-api-main.onrender.com) · [Swagger docs](https://empleados-api-main.onrender.com/swagger-ui/index.html)
+
+**[employees-frontend](https://github.com/jhoel-gavidia/employees-frontend)** — Dashboard consuming the API above
+Next.js 16 · React 19 · TypeScript · Tailwind CSS
+🔗 [Live demo](https://employees-frontend-cyan.vercel.app/)
 
 ---
 
@@ -23,24 +35,29 @@
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **Databases**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Tools**
+**Testing & DevOps**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-
-**Currently Learning**
-
+![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
 ---
 
@@ -67,7 +84,7 @@
 <a href="https://github.com/jhoel-gavidia">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="https://www.linkedin.com/in/jhoel-anderson-gavidia-calderon-99a688401">
+<a href="https://linkedin.com/in/jhoel-anderson-gavidiacalderon-99a688401">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:jhoel.gavidia01@gmail.com">
