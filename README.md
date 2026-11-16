@@ -2,7 +2,7 @@
 <h3 align="center">Java Backend Developer | Informatics Engineering Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&lines=Building+REST+APIs+with+Java+%26+Spring+Boot;Clean+code+%26+good+practices;Always+learning+something+new" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6DB33F&center=true&vCenter=true&width=650&lines=Building+REST+APIs+with+Java+%26+Spring+Boot;Clean+architecture%2C+CQRS+%26+good+practices;Always+learning+something+new" alt="Typing SVG" />
 </p>
 
 ---
@@ -10,21 +10,28 @@
 ### 🚀 About Me
 
 - 🎓 Informatics Engineering student focused on backend development
-- ⚙️ I build REST APIs with Java & Spring Boot, secured with Spring Security and JWT, backed by relational databases and automated tests
+- ⚙️ I build REST APIs with Java & Spring Boot (Spring Security, JWT, Spring Data JPA), relational databases, Flyway migrations and automated tests
+- 🧩 Recently worked on a full inventory system applying domain events, Specifications, Strategy/Factory, Command/Use Case, Query Handlers, CQRS and domain policies
 - 🌱 Currently learning: **microservices** and **cloud deployment (AWS)**
-- 💬 Ask me about: Java, Spring Boot, Spring Data JPA, REST APIs, JWT
+- 💬 Ask me about: Java, Spring Boot, REST APIs, Spring Security/JWT, JPA, testing with Testcontainers
 - 📫 Reach me at: **jhoel.gavidia01@gmail.com**
 
 ---
 
 ### 📌 Featured Projects
 
+**[inventario-api](https://github.com/jhoel-gavidia/inventario-api)** — REST API for workshop inventory management (products, categories, stock movements, users & audit)
+Java 21 · Spring Boot 4 · Spring Security (JWT in HttpOnly cookie) · Spring Data JPA · PostgreSQL · Flyway · Docker/Docker Compose · GitHub Actions CI/CD · Testcontainers · MapStruct · OpenAPI/Swagger
+
+**[inventario-frontend](https://github.com/jhoel-gavidia/inventario-frontend)** — Web app consuming the inventory API
+Next.js 16 · React 19 · TypeScript · Tailwind CSS · TanStack Query · Axios
+
 **[empleados-api](https://github.com/jhoel-gavidia/empleados-api)** — REST API for employee & department management
-Java 21 · Spring Boot · Spring Security (JWT) · PostgreSQL · Docker · GitHub Actions CI/CD · Testcontainers
+Java 21 · Spring Boot · Spring Security (JWT) · PostgreSQL · Docker · GitHub Actions CI/CD · Testcontainers  
 🔗 [Live API](https://empleados-api-main.onrender.com) · [Swagger docs](https://empleados-api-main.onrender.com/swagger-ui/index.html)
 
 **[employees-frontend](https://github.com/jhoel-gavidia/employees-frontend)** — Dashboard consuming the API above
-Next.js 16 · React 19 · TypeScript · Tailwind CSS
+Next.js 16 · React 19 · TypeScript · Tailwind CSS  
 🔗 [Live demo](https://employees-frontend-cyan.vercel.app/)
 
 ---
@@ -38,6 +45,7 @@ Next.js 16 · React 19 · TypeScript · Tailwind CSS
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
 
 **Frontend**
 
@@ -54,6 +62,7 @@ Next.js 16 · React 19 · TypeScript · Tailwind CSS
 **Testing & DevOps**
 
 ![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-17191E?style=for-the-badge&logo=testcontainers&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
