@@ -26,13 +26,11 @@ Java 21 · Spring Boot 4 · Spring Security (JWT in HttpOnly cookie) · Spring D
 **[inventario-frontend](https://github.com/jhoel-gavidia/inventario-frontend)** — Web app consuming the inventory API
 Next.js 16 · React 19 · TypeScript · Tailwind CSS · TanStack Query · Axios
 
-**[empleados-api](https://github.com/jhoel-gavidia/empleados-api)** — REST API for employee & department management
-Java 21 · Spring Boot · Spring Security (JWT) · PostgreSQL · Docker · GitHub Actions CI/CD · Testcontainers  
-🔗 [Live API](https://empleados-api-main.onrender.com) · [Swagger docs](https://empleados-api-main.onrender.com/swagger-ui/index.html)
+**[empleados-api](https://github.com/jhoel-gavidia/empleados-api)** — REST API for employee & department management (runnable locally with Docker Compose)
+Java 21 · Spring Boot · Spring Security (JWT) · PostgreSQL · Docker · GitHub Actions CI · Testcontainers
 
 **[employees-frontend](https://github.com/jhoel-gavidia/employees-frontend)** — Dashboard consuming the API above
-Next.js 16 · React 19 · TypeScript · Tailwind CSS  
-🔗 [Live demo](https://employees-frontend-cyan.vercel.app/)
+Next.js 16 · React 19 · TypeScript · Tailwind CSS
 
 ---
 
@@ -92,9 +90,6 @@ Next.js 16 · React 19 · TypeScript · Tailwind CSS
 <p align="left">
 <a href="https://github.com/jhoel-gavidia">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://linkedin.com/in/jhoel-anderson-gavidiacalderon-99a688401">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:jhoel.gavidia01@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
