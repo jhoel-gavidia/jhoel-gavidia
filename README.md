@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jhoel Gavidia</h1>
-<h3 align="center">Java Backend Developer | Informatics Engineering Student</h3>
+<h3 align="center">Java Backend Developer | Informatics Engineering</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6DB33F&center=true&vCenter=true&width=650&lines=Building+REST+APIs+with+Java+%26+Spring+Boot;Clean+architecture%2C+CQRS+%26+good+practices;Always+learning+something+new" alt="Typing SVG" />
@@ -9,7 +9,7 @@
 
 ### 🚀 About Me
 
-- 🎓 Informatics Engineering student focused on backend development
+- 🎓 Informatics Engineering focused on backend development
 - ⚙️ I build REST APIs with Java & Spring Boot (Spring Security, JWT, Spring Data JPA), relational databases, Flyway migrations and automated tests
 - 🧩 Recently worked on a full inventory system applying domain events, Specifications, Strategy/Factory, Command/Use Case, Query Handlers, CQRS and domain policies
 - 🌱 Currently learning: **microservices** and **cloud deployment (AWS)**
